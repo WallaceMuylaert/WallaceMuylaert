@@ -1,73 +1,91 @@
-<h1 align="center">✨ Hi there, I'm Wallace 👋</h1>
+<h1 align="center">Hi, I'm Wallace 👋</h1>
 
 <p align="center">
-  <strong>Systems Analyst at PGE-RJ | Full Stack Developer | AI & NLP Enthusiast</strong><br/>
-  Turning ideas into real-world tech with React, Node, Python, and Large Language Models. 🚀
-</p>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="250" alt="Coding GIF"/>
+  <strong>Systems Analyst at PGE-RJ · Full Stack Developer · LLM &amp; NLP</strong><br/>
+  I build web platforms and AI-powered tools that turn heavy, manual workflows into something simple to use.
 </p>
 
 ---
 
-## 🎯 GitHub Dashboard
+## 🚀 Featured project
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WallaceMuylaert&theme=tokyonight" alt="Profile Details" />
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WallaceMuylaert&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WallaceMuylaert&theme=tokyonight&utcOffset=-3" alt="Productive Time" />
+### [U2 Sheet](https://github.com/WallaceMuylaert/u2-sheet)
+An open-source spreadsheet component for the web, written in TypeScript and drawn on a canvas.
+
+- Opens `.xlsx`, `.xlsb`, `.xls`, `.ods` and CSV, and saves `.xlsx`
+- Formulas in Portuguese and English (200+ functions), dynamic arrays, defined names, tables and charts
+- Handles large files without freezing the page
+- Written from scratch, MIT licensed
+
+---
+
+## 🧰 What I work with
+
+**AI & NLP**
+
+![LLMs](https://img.shields.io/badge/LLMs-prompt_engineering-6e56cf?style=flat)
+![NLP](https://img.shields.io/badge/NLP-extraction_&_classification-6e56cf?style=flat)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=flat)
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nextjs,tailwind,npm&perline=9" alt="Frontend stack" />
+</p>
+
+**Backend & APIs**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,django,postman&perline=9" alt="Backend stack" />
+</p>
+
+**Data & infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,linux,bash,docker,nginx,git,github,githubactions&perline=10" alt="Data and infrastructure stack" />
+</p>
+
+**Testing & tooling**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vitest,jest,playwright,vscode&perline=9" alt="Testing and tooling" />
 </p>
 
 ---
 
-## 📊 Most Used Languages
+## 🧠 About me
+
+I work as a Systems Analyst at the **Procuradoria Geral do Estado do Rio de Janeiro (PGE-RJ)**, where I design systems that use **large language models** to read, summarize and organize long administrative and legal documents.
+
+What I build:
+
+- 🤖 **AI-powered tools:** information extraction, text classification and NLP bots
+- ⚛️ **Fast, responsive frontends** with React
+- 🔄 **Automated workflows** connecting backends (FastAPI, Django, Node.js) through clean REST APIs
+- 🌐 **Complete web platforms,** from database to interface
+
+What I care about: **performance, clear interfaces, and code that delivers real value** to the people who use it.
+
+---
+
+## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WallaceMuylaert&theme=tokyonight" alt="Linguagens por Repositório" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=WallaceMuylaert&theme=tokyonight" alt="Linguagens com mais Commits" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WallaceMuylaert&theme=tokyonight" alt="Profile details" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WallaceMuylaert&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WallaceMuylaert&theme=tokyonight" alt="Top languages" />
 </p>
 
 ---
 
-## 🌐 About Me
+## 💬 Let's connect
 
-I'm Wallace, a **Full Stack Developer** and **Systems Analyst at PGE-RJ** (Procuradoria Geral do Estado do Rio de Janeiro).
+Open to collaborations and interesting projects.
 
-With a strong foundation in modern web development, my current focus bridges software engineering and **Artificial Intelligence**. A significant part of my routine involves developing architectures utilizing **Large Language Models (LLMs)** and **Natural Language Processing (NLP)** to automate and summarize complex judicial and administrative workflows.
+<!-- Fill in your own links:
+[LinkedIn](https://www.linkedin.com/in/...) · [Email](mailto:...) -->
 
-I build:
-
-- 🤖 **AI-Powered Tools:** Intelligent extraction, text classification, and NLP bots.
-- ⚛️ **High-performance frontends:** Modern, responsive UIs with React.
-- 🔄 **Automated workflows:** Connecting powerful backends (FastAPI / Django / Node.js) with smart REST APIs.
-- 🌐 **Complete web platforms:** End-to-end solutions combining robust databases and clean architecture.
-
-I care about **performance, usability, and delivering real-world value through code**.
-
----
-
-## 🛠️ Tech Stack & Expertise
-
-### 🧠 AI, Machine Learning & NLP
-- **Large Language Models (LLMs) & Prompt Engineering:** Architecting intelligent solutions and automated workflows.
-- **Machine Learning & Classification:** Predictive modeling, text classification, and tree-based algorithms (scikit-learn, XGBoost).
-- **Natural Language Processing (NLP):** Document processing, semantic search, and information extraction.
-- **Python Ecosystem:** Django, FastAPI, and data manipulation.
-
-### 💻 Full Stack Engineering
-- **Frontend Architecture:** React, Vite, Next.js, JavaScript/TypeScript, Tailwind CSS, and Modern UIs.
-- **Backend & APIs:** Node.js, TypeScript, and scalable RESTful integrations.
-- **Databases:** PostgreSQL, MongoDB, and ORMs (Sequelize).
-- **Infrastructure & Ops:** Linux Environments, server maintenance, and automation scripts.
-
----
-
-## 💬 Let's Connect
-
-Open to freelance opportunities, collaborations, and innovative tech projects.
-
-<p align="center">
-  <strong>“Code. Create. Ship.”</strong>
-</p>
+<p align="center"><em>Code. Create. Ship.</em></p>
