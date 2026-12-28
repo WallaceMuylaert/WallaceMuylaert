@@ -5,6 +5,10 @@
   I build web platforms and AI-powered tools that turn heavy, manual workflows into something simple to use.
 </p>
 
+<p align="center">
+  <a href="https://github.com/sponsors/WallaceMuylaert"><img src="https://img.shields.io/badge/Buy_me_a_coffee-GitHub_Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Buy me a coffee on GitHub Sponsors" /></a>
+</p>
+
 ---
 
 ## 🚀 Featured project
@@ -12,10 +16,13 @@
 ### [U2 Sheet](https://github.com/WallaceMuylaert/u2-sheet)
 An open-source spreadsheet component for the web, written in TypeScript and drawn on a canvas.
 
-- Opens `.xlsx`, `.xlsb`, `.xls`, `.ods` and CSV, and saves `.xlsx`
-- Formulas in Portuguese and English (200+ functions), dynamic arrays, defined names, tables and charts
+- Opens `.xlsx`, `.xlsb`, `.xls`, `.ods` and CSV, and saves to all of them
+- 501 functions, with formulas in Portuguese, English and Spanish
+- Dynamic arrays, defined names, tables, pivot tables and charts
 - Handles large files without freezing the page
 - Written from scratch, MIT licensed
+
+[**▶ Try it in your browser**](https://wallacemuylaert.github.io/u2-sheet/)
 
 ---
 
@@ -72,12 +79,20 @@ What I care about: **performance, clear interfaces, and code that delivers real 
 ## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WallaceMuylaert&theme=tokyonight" alt="Profile details" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WallaceMuylaert/WallaceMuylaert/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WallaceMuylaert/WallaceMuylaert/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/WallaceMuylaert/WallaceMuylaert/output/snake.svg" alt="Snake eating my GitHub contributions" />
+  </picture>
 </p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WallaceMuylaert&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WallaceMuylaert&theme=tokyonight" alt="Top languages" />
-</p>
+
+---
+
+## ☕ Buy me a coffee
+
+My open-source work is free and will stay that way. If it helped you and you'd like to support it, any amount is welcome:
+
+[**☕ Support me on GitHub Sponsors**](https://github.com/sponsors/WallaceMuylaert)
 
 ---
 
